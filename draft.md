@@ -47,6 +47,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **CRAN**
 
+* [{healthbR} 0.2.0](https://cran.r-project.org/package=healthbR): Access Brazilian Public Health Data from DATASUS, IBGE Surveys, and Regulatory Agencies
 
 **Bioconductor**
 
